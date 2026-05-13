@@ -1,0 +1,14 @@
+numpy
+pandas
+requests
+tqdm
+PyYAML
+scikit-learn
+scipy
+seaborn
+matplotlib
+jupyter
+llama-index
+llama-index-embeddings-huggingface
+llama-index-llms-openai-like
+llama-index-llms-ollama

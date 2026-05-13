@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs and local outputs
+*.log
+outputs/
+results/
+tmp/
+
+# Large local model and data artifacts
+models/
+data/
+RAG/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.parquet
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
